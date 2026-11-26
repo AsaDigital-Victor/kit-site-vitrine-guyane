@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Café du coin</title>
-  <meta name="description" content="Salon de café à Cayenne, café, thé, milkshake, crêpes et gauffres">
+  <meta name="description" content="Salon de café à Cayenne, café, thé, milkshakes, crêpes et gaufres">
   <link rel="stylesheet" href="css/themes.css">
   <link rel="stylesheet" href="css/style.css">
 </head>
@@ -44,7 +44,7 @@
             </article>
 
             <article>
-                <h3>Nos casses-dalles !</h3>
+                <h3>Nos casse-dalles !</h3>
                 <p>Profitez de nos crêpes, gaufres et pancakes</p>
             </article>
         </section>
@@ -92,30 +92,44 @@
         <section id="contact">
                 
             <h2>Nous contacter</h2>
-            <address>Café du coin<br>12 rue Lalouette, 97300 Cayenne<br>
+            <address>Café du coin<br>Place des Palmistes, 97300 Cayenne<br>
                 
                 <a href="tel:+594594000000">05 94 00 00 00</a>
                 
             </address>
                 
 
-        <form action="envoi.php" method="post">
-                
-            <label for="nom">Votre nom</label>
-                
-            <input type="text" id="nom" name="nom" autocomplete="name" required>
-                
-            <label for="email">Votre e-mail</label>
-                
-            <input type="email" id="email" name="email" autocomplete="email" required>
-                
-            <label for="message">Votre message</label>
-                
-            <textarea id="message" name="message" rows="5" required></textarea>
-                
-            <button type="submit">Envoyer</button>
-                
-        </form>
+            <form action="envoi.php" method="post">
+                    
+                <label for="nom">Votre nom</label>
+                    
+                <input type="text" id="nom" name="nom" autocomplete="name" required>
+                    
+                <label for="email">Votre e-mail</label>
+                    
+                <input type="email" id="email" name="email" autocomplete="email" required>
+                    
+                <label for="message">Votre message</label>
+                    
+                <textarea id="message" name="message" rows="5" required></textarea>
+
+
+                <div class="piege" aria-hidden="true">       
+                <label for="site_web">Ne pas remplir ce champ</label>          
+                <input type="text" id="site_web" name="site_web" tabindex="-1" autocomplete="off">  
+                </div>
+                    
+                <button type="submit">Envoyer</button>
+                    
+            </form>
+
+            <p id="envoi-ok" class="message-envoi message-ok">
+            Merci, votre message est bien parti ! Nous vous répondons rapidement.                   
+            </p>
+                    
+            <p id="envoi-erreur" class="message-envoi message-erreur">    
+            Oups, le message n'a pas pu partir. Vérifiez les champs ou appelez-nous directement.   
+            </p>
             
         </section>
 
@@ -137,10 +151,18 @@
     <footer>
         <p>© 2026 Café du coin</p>
         <nav>
-            <a href="mentions-legales.html">Mentions-legales</a><br>
-            <a href="confidentialite.html">Politique de confidentialité</a><br>
+            <a href="mentions-legales.html">Mentions-legales</a>
+            <a href="confidentialite.html">Politique de confidentialité</a>
         </nav>
     </footer>
+
+
+    <a class="whatsapp"
+    href="https://wa.me/594694000000?text=Bonjour%2C%20je%20vous%20contacte%20depuis%20votre%20site."   
+    target="_blank" rel="noopener" 
+    aria-label="Nous écrire sur WhatsApp">
+    WhatsApp
+    </a>
 
 </body>
 </html>
