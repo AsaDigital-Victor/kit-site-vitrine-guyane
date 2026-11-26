@@ -1,0 +1,27 @@
+/* ===== Thème Forêt (thème par défaut) ===== */
+:root,
+[data-theme="foret"] {
+  --couleur-principale: #0F3D2E;  /* vert forêt profond : header, titres */
+  --couleur-secondaire: #2E7D5B;  /* vert feuille : liens, survols */
+  --couleur-accent:     #F2C14E;  /* jaune : boutons, détails */
+  --couleur-fond:       #F7F5EF;  /* blanc cassé : fond de page */
+  --couleur-texte:      #1C1C1C;  /* presque noir : le texte */
+}
+
+/* ===== Thème Fleuve ===== */
+[data-theme="fleuve"] {
+  --couleur-principale: #0B4F6C;  /* bleu fleuve profond */
+  --couleur-secondaire: #01BAEF;  /* bleu turquoise */
+  --couleur-accent:     #C4813D;  /* ocre, couleur du fleuve chargé */
+  --couleur-fond:       #FBFBFF;  /* blanc légèrement bleuté */
+  --couleur-texte:      #20232A;  /* gris très foncé */
+}
+
+/* ===== Thème Carbet ===== */
+[data-theme="carbet"] {
+  --couleur-principale: #7A2E1F;  /* brun bois rouge */
+  --couleur-secondaire: #E4572E;  /* orange terre cuite */
+  --couleur-accent:     #FFC857;  /* jaune soleil */
+  --couleur-fond:       #FFF8EE;  /* crème chaude */
+  --couleur-texte:      #2B2118;  /* brun très foncé */
+}
