@@ -1,0 +1,7 @@
+# Fichiers système et éditeur
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Réglages privés (ne jamais publier)
+config.local.php
